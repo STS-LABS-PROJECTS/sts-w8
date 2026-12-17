@@ -1,0 +1,4 @@
+GSAP 3.13.0 (gsap.min.js), by GreenSock / Webflow.
+Used under GSAP's "no charge" Standard License, which allows its use in commercial products:
+https://gsap.com/standard-license
+The file is unmodified, as published on npm (gsap@3.13.0, dist/gsap.min.js).

@@ -1,0 +1,499 @@
+[
+ {
+  "name": "g_tab",
+  "min": 0,
+  "max": 32,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_oscw",
+  "min": 0,
+  "max": 63,
+  "init": 40,
+  "step": 1
+ },
+ {
+  "name": "g_upper",
+  "min": 0,
+  "max": 1,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "g_chr",
+  "min": 0,
+  "max": 2,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "g_subm",
+  "min": 0,
+  "max": 2,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_subw",
+  "min": 0,
+  "max": 63,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_subdet",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_osclv",
+  "min": 0,
+  "max": 100,
+  "init": 100,
+  "step": 0.01
+ },
+ {
+  "name": "g_sublv",
+  "min": 0,
+  "max": 100,
+  "init": 100,
+  "step": 0.01
+ },
+ {
+  "name": "g_e1w",
+  "min": -100,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_cut",
+  "min": 0,
+  "max": 100,
+  "init": 100,
+  "step": 0.01
+ },
+ {
+  "name": "g_res",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_e1f",
+  "min": -100,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_slope",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_rcomp",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_a1",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_d1",
+  "min": 0,
+  "max": 100,
+  "init": 50,
+  "step": 0.01
+ },
+ {
+  "name": "g_s1",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_r1",
+  "min": 0,
+  "max": 100,
+  "init": 30,
+  "step": 0.01
+ },
+ {
+  "name": "g_a2",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_d2",
+  "min": 0,
+  "max": 100,
+  "init": 50,
+  "step": 0.01
+ },
+ {
+  "name": "g_s2",
+  "min": 0,
+  "max": 100,
+  "init": 100,
+  "step": 0.01
+ },
+ {
+  "name": "g_r2",
+  "min": 0,
+  "max": 100,
+  "init": 25,
+  "step": 0.01
+ },
+ {
+  "name": "g_a3",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_d3",
+  "min": 0,
+  "max": 100,
+  "init": 30,
+  "step": 0.01
+ },
+ {
+  "name": "g_e3a",
+  "min": -100,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_e3d",
+  "min": 0,
+  "max": 3,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_vlin",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_lfow",
+  "min": 0,
+  "max": 3,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_lfor",
+  "min": 0,
+  "max": 100,
+  "init": 45,
+  "step": 0.01
+ },
+ {
+  "name": "g_lfod",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_lfos",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_mwl",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_m_key_w",
+  "min": -100,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_m_key_f",
+  "min": -100,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_m_key_l",
+  "min": -100,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_m_key_po",
+  "min": -100,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_m_key_ps",
+  "min": -100,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_m_vel_w",
+  "min": -100,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_m_vel_f",
+  "min": -100,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_m_vel_l",
+  "min": -100,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_m_vel_po",
+  "min": -100,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_m_vel_ps",
+  "min": -100,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_m_mod_w",
+  "min": -100,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_m_mod_f",
+  "min": -100,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_m_mod_l",
+  "min": -100,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_m_mod_po",
+  "min": -100,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_m_mod_ps",
+  "min": -100,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_m_tch_w",
+  "min": -100,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_m_tch_f",
+  "min": -100,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_m_tch_l",
+  "min": -100,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_m_tch_po",
+  "min": -100,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_m_tch_ps",
+  "min": -100,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_m_bnd_w",
+  "min": -100,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_m_bnd_f",
+  "min": -100,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_m_bnd_l",
+  "min": -100,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_m_bnd_po",
+  "min": -100,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_m_bnd_ps",
+  "min": -100,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_m_lfo_w",
+  "min": -100,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_m_lfo_f",
+  "min": -100,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_m_lfo_l",
+  "min": -100,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_m_lfo_po",
+  "min": -100,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_m_lfo_ps",
+  "min": -100,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_vmode",
+  "min": 0,
+  "max": 1,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "g_pvoices",
+  "min": 2,
+  "max": 8,
+  "init": 8,
+  "step": 1
+ },
+ {
+  "name": "g_legato",
+  "min": 0,
+  "max": 1,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "g_hold",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_glide",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_bendv",
+  "min": 0,
+  "max": 12,
+  "init": 2,
+  "step": 1
+ },
+ {
+  "name": "g_vol",
+  "min": 0,
+  "max": 100,
+  "init": 25,
+  "step": 0.01
+ },
+ {
+  "name": "g_tune",
+  "min": -100,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ }
+]

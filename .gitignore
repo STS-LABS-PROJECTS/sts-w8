@@ -1,0 +1,6 @@
+/build/
+/build-*/
+/web/
+*.log
+.vs/
+node_modules/

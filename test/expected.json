@@ -1,0 +1,112 @@
+{
+ "8bit-env-scan.json": {
+  "samples": 153600,
+  "rms": 0.102236327,
+  "peak": 0.3001419584
+ },
+ "8bit-top.json": {
+  "samples": 76800,
+  "rms": 0.09526448719,
+  "peak": 0.1983988074
+ },
+ "clean-env-scan.json": {
+  "samples": 153600,
+  "rms": 0.1069149514,
+  "peak": 0.2474504447
+ },
+ "clean-top-44k.json": {
+  "samples": 70560,
+  "rms": 0.09825039856,
+  "peak": 0.2068174792
+ },
+ "env-hold-lin.json": {
+  "samples": 192000,
+  "rms": 0.07753736068,
+  "peak": 0.2721422226
+ },
+ "env3-pitch-both.json": {
+  "samples": 96000,
+  "rms": 0.1550776243,
+  "peak": 0.4406653488
+ },
+ "filter-res-slope.json": {
+  "samples": 172800,
+  "rms": 0.1022469959,
+  "peak": 0.8426900567
+ },
+ "hold.json": {
+  "samples": 144000,
+  "rms": 0.1785794499,
+  "peak": 0.522552723
+ },
+ "init-chord.json": {
+  "samples": 134400,
+  "rms": 0.1674993945,
+  "peak": 0.7028149425
+ },
+ "lfo-delay-key.json": {
+  "samples": 172800,
+  "rms": 0.1134527512,
+  "peak": 0.2637178502
+ },
+ "matrix-perf.json": {
+  "samples": 192000,
+  "rms": 0.01160937355,
+  "peak": 0.02728791032
+ },
+ "mono-legato-glide.json": {
+  "samples": 134400,
+  "rms": 0.1227065711,
+  "peak": 0.3076646388
+ },
+ "poly-steal.json": {
+  "samples": 153600,
+  "rms": 0.03707387755,
+  "peak": 0.2924691983
+ },
+ "preset-bit-sequence.json": {
+  "samples": 172800,
+  "rms": 0.04815623946,
+  "peak": 0.7941154635
+ },
+ "preset-gargle-bass.json": {
+  "samples": 172800,
+  "rms": 0.1193352382,
+  "peak": 0.8139968959
+ },
+ "preset-metal-chime.json": {
+  "samples": 172800,
+  "rms": 0.08766089778,
+  "peak": 0.7800781368
+ },
+ "preset-talking-chords.json": {
+  "samples": 172800,
+  "rms": 0.1559507035,
+  "peak": 0.7832763298
+ },
+ "raw-96k.json": {
+  "samples": 153600,
+  "rms": 0.2871591801,
+  "peak": 0.6425873226
+ },
+ "raw-sub-offset.json": {
+  "samples": 115200,
+  "rms": 0.1656177878,
+  "peak": 0.3641075148
+ },
+ "sub-direct-env3.json": {
+  "samples": 134400,
+  "rms": 0.1529643498,
+  "peak": 0.3116237759
+ },
+ "upper-ring-lfo.json": {
+  "samples": 153600,
+  "rms": 0.1085899243,
+  "peak": 0.2844845357
+ },
+ "user-table.json": {
+  "samples": 134400,
+  "rms": 0.1200310512,
+  "peak": 0.2560181591
+ }
+}
