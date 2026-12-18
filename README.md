@@ -94,18 +94,19 @@ computers and people.
 
 ## Install
 
-**You need:** Windows 10 or 11 (64-bit), a host that loads VST3 or CLAP instruments (tested in Ableton Live and REAPER), and
+**You need:** Windows 10 or 11 (64-bit), a VST3 host (tested in Ableton Live and REAPER), and
 the Microsoft Edge WebView2 Runtime — already part of Windows 11; on Windows 10 get it from
 [Microsoft](https://developer.microsoft.com/microsoft-edge/webview2/) if the plug-in window stays empty.
 
-1. Download `STS-W8-<version>-win64.zip` from [Releases](https://github.com/STS-LABS-PROJECTS/sts-w8/releases) and unzip it.
-2. **VST3:** copy the `STS-W8.vst3` folder into `C:\Program Files\Common Files\VST3\`.
-3. **CLAP:** copy `STS-W8.clap` **and** the `STS-W8-web` folder, side by side, into `C:\Program Files\Common Files\CLAP\`
-   (or, without admin rights, `%LOCALAPPDATA%\Programs\Common\CLAP\`). The plug-in loads its interface from that folder.
-4. Rescan plug-ins in your host and put **STS-W8** on an instrument / MIDI track.
+1. Download `STS-W8-<version>-win64.zip` from [Releases](https://github.com/STS-LABS-PROJECTS/sts-w8/releases) and unzip it: inside are the plug-in and its licence.
+2. Copy the `STS-W8.vst3` folder into `C:\Program Files\Common Files\VST3\`.
+3. Rescan plug-ins in your host and put **STS-W8** on an instrument / MIDI track.
 
 Your files — the User bank, imported banks — live in `Documents\STS LABS\STS-W8\`.
 To uninstall, delete what you copied (and that folder, if you want your sounds gone too).
+
+The download is the VST3. For **CLAP**, [build from source](#build-from-source): `scripts\install.ps1` puts the CLAP and its
+interface folder in place.
 
 <details>
 <summary><b>Troubleshooting</b></summary>
@@ -115,7 +116,7 @@ To uninstall, delete what you copied (and that folder, if you want your sounds g
 | Problem | Fix |
 |:--|:--|
 | The window opens empty or white | Install the [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) (Evergreen), then reopen the plug-in. |
-| The host does not list STS-W8 | Check the folder (step 2 or 3), then rescan. For CLAP, `STS-W8-web` must sit next to `STS-W8.clap`. |
+| The host does not list STS-W8 | Check the folder (step 2), then rescan. For a CLAP built from source, `STS-W8-web` must sit next to `STS-W8.clap`. |
 | A new build will not install | Close the host first: Windows keeps a loaded plug-in file locked. |
 | My computer keyboard stops playing the host | It should not: keys the plug-in does not use go on to the host while its window has focus. Click the host's window and try again, and tell us in an issue. |
 | macOS or Linux? | Not yet: the editor uses WebView2 and Windows file dialogs. The engine and the interface are portable — ports are welcome. |
